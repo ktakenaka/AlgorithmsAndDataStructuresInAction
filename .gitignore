@@ -3,3 +3,5 @@ Python/.idea
 *-checkpoint.ipynb
 Python/**/tests/data
 **/HuffmanExercise.java
+__pycache__/
+*.pyc
