@@ -1,0 +1,4 @@
+{
+  "name": "Algorithms and Data Structures in Action",
+  "install": "bash .cursor/install.sh"
+}
